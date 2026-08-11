@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-deployment
+  labels:
+    app: custom-nginx
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: custom-nginx
+  template:
+    metadata:
+      labels:
+        app: custom-nginx
+    spec:
+      containers:
+      - name: custom-nginx
+        image: dukedong/custom-nginx:v1.0.0
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 80

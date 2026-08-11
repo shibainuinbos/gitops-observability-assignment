@@ -1,0 +1,11 @@
+﻿NAME                                                READY   STATUS    RESTARTS         AGE
+argocd-application-controller-0                     1/1     Running   2 (31m ago)      34h
+argocd-applicationset-controller-7f7b6c9856-t7gtz   1/1     Running   53 (7m35s ago)   34h
+argocd-dex-server-6b857cf79c-kbfxs                  1/1     Running   2 (31m ago)      34h
+argocd-notifications-controller-5f5fbbbd8-2xv5h     1/1     Running   2 (31m ago)      34h
+argocd-redis-65fc4c87dc-bjzsg                       1/1     Running   2 (31m ago)      34h
+argocd-repo-server-98bcc57b5-rcfdd                  1/1     Running   0                7m10s
+argocd-server-767dfcb8f9-x8p2s                      1/1     Running   2 (31m ago)      34h
+NAME                       SYNC STATUS   HEALTH STATUS
+gitops-observability-app   Synced        Healthy
+

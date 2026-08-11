@@ -1,0 +1,2 @@
+﻿17f0485 Add generated terminal output evidence logs
+d82c08b Initial commit of GitOps application and observability resources

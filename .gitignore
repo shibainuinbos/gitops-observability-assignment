@@ -1,0 +1,6 @@
+kind.exe
+.git/
+.idea/
+.vscode/
+node_modules/
+npm-debug.log
